@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>María Valle — Portfolio · Extracto de cuenta</title>
+<title>María Valle — Portfolio · Account Statement</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Syne:wght@400..800&family=IBM+Plex+Mono:wght@400;500;600&family=Comfortaa:wght@600;700&display=swap" rel="stylesheet">
@@ -25,8 +25,8 @@
   .slide.incoming{opacity:1;visibility:visible;pointer-events:none;z-index:1;transform:translateX(100%)}
   .slide.exit-left{transform:translateX(-100%)}
 
-  /* ── special transition: tarjeta → extracto — la tarjeta pasa por el
-     datáfono hacia la izquierda, y ese mismo gesto arrastra la página ── */
+  /* ── special transition: card → statement — the card swipes through the
+     card reader to the left, and that same gesture drags the page along ── */
   #tarjetaCard{position:relative;overflow:hidden;
     transition:transform .46s cubic-bezier(.22,.68,.32,1),opacity .46s ease}
   #tarjetaCard::before{content:"";position:absolute;top:0;bottom:0;right:-45%;width:30%;
@@ -98,18 +98,18 @@
 <div id="gate">
   <form id="gateForm" autocomplete="off">
     <div class="gate-mark">mv&nbsp;™</div>
-    <label for="gatePass">CONTRASEÑA DE ACCESO</label>
+    <label for="gatePass">ACCESS PASSWORD</label>
     <input id="gatePass" type="password" autocomplete="off" spellcheck="false" autocapitalize="off">
-    <button type="submit">ENTRAR ↗</button>
-    <div id="gateError">Contraseña incorrecta</div>
+    <button type="submit">ENTER ↗</button>
+    <div id="gateError">Incorrect password</div>
   </form>
 </div>
 
 <div id="stage">
   <div id="canvas">
 
-    <!-- ══ 01 · PORTADA — LA TARJETA ══ -->
-    <section class="slide" data-label="Portada" style="box-sizing:border-box;background:#FAF8F5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:44px;font-family:'Syne',sans-serif;color:#2A1650">
+    <!-- ══ 01 · COVER — THE CARD ══ -->
+    <section class="slide" data-label="Cover" style="box-sizing:border-box;background:#FAF8F5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:44px;font-family:'Syne',sans-serif;color:#2A1650">
       <div id="tarjetaCard" style="width:1060px;height:640px;background:#2A1650;border-radius:32px;box-shadow:0 30px 80px rgba(42,22,80,0.28);padding:64px 72px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between">
         <div style="display:flex;justify-content:space-between;align-items:flex-start">
           <div style="width:98px;height:72px;background:var(--chip);border-radius:14px;position:relative;overflow:hidden">
@@ -129,238 +129,238 @@
             <div style="font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#B8B4DC">GRAPHIC &amp; BRAND DESIGNER</div>
           </div>
           <div style="display:flex;flex-direction:column;gap:8px;align-items:flex-end">
-            <div style="font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#B8B4DC">MIEMBRO DESDE</div>
+            <div style="font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#B8B4DC">MEMBER SINCE</div>
             <div style="font-family:var(--mono);font-size:34px;letter-spacing:0.14em;color:#FAF8F5">2023</div>
           </div>
         </div>
       </div>
-      <div style="font-family:var(--mono);font-size:24px;letter-spacing:0.2em;color:#4A2D7F">PORTFOLIO · EXTRACTO DE CUENTA · 2026</div>
+      <div style="font-family:var(--mono);font-size:24px;letter-spacing:0.2em;color:#4A2D7F">PORTFOLIO · ACCOUNT STATEMENT · 2026</div>
     </section>
 
-    <!-- ══ 02 · EXTRACTO DE MOVIMIENTOS ══ -->
-    <section class="slide" data-label="Extracto" style="box-sizing:border-box;background:#FAF8F5;padding:80px 100px 56px;display:flex;flex-direction:column;color:#2A1650">
+    <!-- ══ 02 · STATEMENT OF TRANSACTIONS ══ -->
+    <section class="slide" data-label="Statement" style="box-sizing:border-box;background:#FAF8F5;padding:80px 100px 56px;display:flex;flex-direction:column;color:#2A1650">
       <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">
         <span>MARÍA VALLE · PORTFOLIO</span>
-        <span>PERIODO 2023 — 2026</span>
+        <span>PERIOD 2023 — 2026</span>
       </div>
-      <h1 style="font-family:'Playfair Display',serif;font-style:italic;font-weight:500;font-size:100px;line-height:1.05;margin:36px 0 56px">Extracto de movimientos</h1>
+      <h1 style="font-family:'Playfair Display',serif;font-style:italic;font-weight:500;font-size:100px;line-height:1.05;margin:36px 0 56px">Statement of transactions</h1>
       <div style="display:grid;grid-template-columns:400px 1fr 560px;gap:0 40px;padding:0 0 18px;border-bottom:1px dashed rgba(42,22,80,0.4);font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">
-        <span>CONCEPTO</span>
-        <span>DETALLE</span>
-        <span style="text-align:right">IMPORTE</span>
+        <span>DESCRIPTION</span>
+        <span>DETAIL</span>
+        <span style="text-align:right">AMOUNT</span>
       </div>
       <div style="display:grid;grid-template-columns:400px 1fr 560px;gap:0 40px;align-items:baseline;padding:34px 0;border-bottom:1px dashed rgba(42,22,80,0.4);font-family:var(--mono);font-size:30px;letter-spacing:0.08em">
         <span style="font-weight:600">KROMA</span>
-        <span style="color:#4A2D7F">IDENTIDAD DE MARCA</span>
-        <span style="text-align:right;font-weight:600">+1 SISTEMA COMPLETO</span>
+        <span style="color:#4A2D7F">BRAND IDENTITY</span>
+        <span style="text-align:right;font-weight:600">+1 COMPLETE SYSTEM</span>
       </div>
       <div style="display:grid;grid-template-columns:400px 1fr 560px;gap:0 40px;align-items:baseline;padding:34px 0;border-bottom:1px dashed rgba(42,22,80,0.4);font-family:var(--mono);font-size:30px;letter-spacing:0.08em">
         <span style="font-weight:600">ACTIVUM</span>
-        <span style="color:#4A2D7F">CONTENIDO RRSS</span>
-        <span style="text-align:right;font-weight:600">+50 PIEZAS/MES</span>
+        <span style="color:#4A2D7F">SOCIAL CONTENT</span>
+        <span style="text-align:right;font-weight:600">+50 ASSETS/MONTH</span>
       </div>
       <div style="display:grid;grid-template-columns:400px 1fr 560px;gap:0 40px;align-items:baseline;padding:34px 0;border-bottom:1px dashed rgba(42,22,80,0.4);font-family:var(--mono);font-size:30px;letter-spacing:0.08em">
         <span style="font-weight:600">ACTIVUM INSIDE</span>
-        <span style="color:#4A2D7F">REVISTA INTERNA · DISEÑO Y WEB</span>
+        <span style="color:#4A2D7F">INTERNAL MAGAZINE · DESIGN &amp; WEB</span>
         <span style="text-align:right;font-weight:600">+1 NEWSLETTER</span>
       </div>
       <div style="display:grid;grid-template-columns:400px 1fr 560px;gap:0 40px;align-items:baseline;padding:34px 0;border-bottom:1px dashed rgba(42,22,80,0.4);font-family:var(--mono);font-size:30px;letter-spacing:0.08em">
         <span style="font-weight:600">FREELANCE</span>
         <span style="color:#4A2D7F">BRANDING &amp; WEB</span>
-        <span style="text-align:right;font-weight:600">+1 PROYECTO PROPIO</span>
+        <span style="text-align:right;font-weight:600">+1 PERSONAL PROJECT</span>
       </div>
       <div style="display:flex;justify-content:space-between;padding:34px 0 0;font-family:var(--mono);font-size:26px;letter-spacing:0.14em;color:#4A2D7F">
-        <span>SALDO A FAVOR</span>
-        <span>VER PÁG. 11</span>
+        <span>CREDIT BALANCE</span>
+        <span>SEE PG. 11</span>
       </div>
       <div style="flex:1"></div>
       <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">
-        <span>MARÍA VALLE — EXTRACTO DE CUENTA</span>
-        <span>PÁG. 02/11</span>
+        <span>MARÍA VALLE — ACCOUNT STATEMENT</span>
+        <span>PG. 02/11</span>
       </div>
     </section>
 
-    <!-- ══ 03 · KROMA — APERTURA ══ -->
+    <!-- ══ 03 · KROMA — OPENING ══ -->
     <section class="slide" data-label="Kroma" style="box-sizing:border-box;background:#F5E6E8;padding:80px 100px 56px;display:flex;flex-direction:column;color:#2A1650">
       <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">
-        <span>TRANSACCIÓN Nº 001</span>
-        <span>CONCEPTO: IDENTIDAD DE MARCA</span>
+        <span>TRANSACTION NO. 001</span>
+        <span>DESCRIPTION: BRAND IDENTITY</span>
       </div>
       <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:36px">
         <h1 style="font-family:'Playfair Display',serif;font-style:italic;font-weight:500;font-size:220px;line-height:1;margin:0">Kroma</h1>
         <div style="border-top:1px dashed rgba(42,22,80,0.4);padding-top:36px;max-width:980px;display:flex;flex-direction:column;gap:32px;align-items:flex-start">
-          <p style="font-family:'Syne',sans-serif;font-size:32px;line-height:1.5;margin:0">Nueva línea de negocio de Activum centrada en el emotional living. Identidad creada desde cero: logotipo, paleta kromática, sistema tipográfico y aplicaciones.</p>
-          <a href="assets/uploads/Kroma Brand Book.pdf" download="Kroma Brand Book.pdf" style="display:inline-flex;align-items:center;gap:14px;font-family:var(--mono);font-size:24px;letter-spacing:0.12em;color:#FAF8F5;background:#2A1650;padding:18px 40px;border-radius:999px;text-decoration:none">DESCARGAR DOSSIER COMPLETO — PDF ↓</a>
+          <p style="font-family:'Syne',sans-serif;font-size:32px;line-height:1.5;margin:0">New business line from Activum centred on emotional living. Identity built from scratch: logo, kromatic palette, typographic system and applications.</p>
+          <a href="assets/uploads/Kroma Brand Book.pdf" download="Kroma Brand Book.pdf" style="display:inline-flex;align-items:center;gap:14px;font-family:var(--mono);font-size:24px;letter-spacing:0.12em;color:#FAF8F5;background:#2A1650;padding:18px 40px;border-radius:999px;text-decoration:none">DOWNLOAD FULL DOSSIER — PDF ↓</a>
         </div>
       </div>
       <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">
-        <span>MARÍA VALLE — EXTRACTO DE CUENTA</span>
-        <span>PÁG. 03/11</span>
+        <span>MARÍA VALLE — ACCOUNT STATEMENT</span>
+        <span>PG. 03/11</span>
       </div>
     </section>
 
-    <!-- ══ 04 · KROMA — DIRECCIÓN VISUAL ══ -->
-    <section class="slide" data-label="Kroma · Dirección visual" style="box-sizing:border-box;background:#FAF8F5;padding:70px 100px 56px;display:flex;flex-direction:column;gap:40px;color:#2A1650">
+    <!-- ══ 04 · KROMA — VISUAL DIRECTION ══ -->
+    <section class="slide" data-label="Kroma · Visual Direction" style="box-sizing:border-box;background:#FAF8F5;padding:70px 100px 56px;display:flex;flex-direction:column;gap:40px;color:#2A1650">
       <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">
-        <span>001 · KROMA — DIRECCIÓN VISUAL</span>
-        <span>REF. IDENTIDAD</span>
+        <span>001 · KROMA — VISUAL DIRECTION</span>
+        <span>REF. IDENTITY</span>
       </div>
       <div style="flex:1;display:flex;gap:56px;min-height:0">
         <div style="width:980px;display:flex;flex-direction:column;gap:14px">
           <div class="ph" style="width:980px;height:640px;border-radius:18px;overflow:hidden">
-            <img src="assets/kroma/logo-principal.png" alt="Logotipo Kroma" style="width:100%;height:100%;object-fit:cover">
+            <img src="assets/kroma/logo-principal.png" alt="Kroma logo" style="width:100%;height:100%;object-fit:cover">
           </div>
-          <span style="font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">LOGOTIPO PRINCIPAL — BRAND BOOK PÁG. 5</span>
+          <span style="font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">PRIMARY LOGO — BRAND BOOK PG. 5</span>
         </div>
         <div style="flex:1;display:flex;flex-direction:column;gap:32px">
           <div style="display:flex;flex-direction:column;gap:6px">
-            <div style="font-family:var(--mono);font-size:24px;letter-spacing:0.16em;color:#4A2D7F;padding-bottom:14px">PALETA KROMÁTICA</div>
-            <div style="display:flex;align-items:center;gap:18px;padding:7px 0"><span style="width:40px;height:40px;border-radius:50%;background:#1D1C3B"></span><span style="flex:1;font-family:var(--mono);font-size:24px;letter-spacing:0.08em">AZUL PETRÓLEO</span><span style="font-family:var(--mono);font-size:24px;color:#4A2D7F">#1D1C3B</span></div>
-            <div style="display:flex;align-items:center;gap:18px;padding:7px 0"><span style="width:40px;height:40px;border-radius:50%;background:#95C6E8"></span><span style="flex:1;font-family:var(--mono);font-size:24px;letter-spacing:0.08em">AZUL BRUMA</span><span style="font-family:var(--mono);font-size:24px;color:#4A2D7F">#95C6E8</span></div>
-            <div style="display:flex;align-items:center;gap:18px;padding:7px 0"><span style="width:40px;height:40px;border-radius:50%;background:#9A8DC3"></span><span style="flex:1;font-family:var(--mono);font-size:24px;letter-spacing:0.08em">LAVANDA</span><span style="font-family:var(--mono);font-size:24px;color:#4A2D7F">#9A8DC3</span></div>
-            <div style="display:flex;align-items:center;gap:18px;padding:7px 0"><span style="width:40px;height:40px;border-radius:50%;background:#C98EAA"></span><span style="flex:1;font-family:var(--mono);font-size:24px;letter-spacing:0.08em">MALVA EMPOLVADO</span><span style="font-family:var(--mono);font-size:24px;color:#4A2D7F">#C98EAA</span></div>
-            <div style="display:flex;align-items:center;gap:18px;padding:7px 0"><span style="width:40px;height:40px;border-radius:50%;background:#FDFDFB;box-shadow:inset 0 0 0 1px rgba(42,22,80,0.25)"></span><span style="flex:1;font-family:var(--mono);font-size:24px;letter-spacing:0.08em">BLANCO CALMA</span><span style="font-family:var(--mono);font-size:24px;color:#4A2D7F">#FDFDFB</span></div>
-            <div style="display:flex;align-items:center;gap:18px;padding:7px 0"><span style="width:40px;height:40px;border-radius:50%;background:#F19F72"></span><span style="flex:1;font-family:var(--mono);font-size:24px;letter-spacing:0.08em">MIEL</span><span style="font-family:var(--mono);font-size:24px;color:#4A2D7F">#F19F72</span></div>
-            <div style="display:flex;align-items:center;gap:18px;padding:7px 0"><span style="width:40px;height:40px;border-radius:50%;background:#E8764B"></span><span style="flex:1;font-family:var(--mono);font-size:24px;letter-spacing:0.08em">TERRACOTA</span><span style="font-family:var(--mono);font-size:24px;color:#4A2D7F">#E8764B</span></div>
+            <div style="font-family:var(--mono);font-size:24px;letter-spacing:0.16em;color:#4A2D7F;padding-bottom:14px">KROMATIC PALETTE</div>
+            <div style="display:flex;align-items:center;gap:18px;padding:7px 0"><span style="width:40px;height:40px;border-radius:50%;background:#1D1C3B"></span><span style="flex:1;font-family:var(--mono);font-size:24px;letter-spacing:0.08em">PETROL BLUE</span><span style="font-family:var(--mono);font-size:24px;color:#4A2D7F">#1D1C3B</span></div>
+            <div style="display:flex;align-items:center;gap:18px;padding:7px 0"><span style="width:40px;height:40px;border-radius:50%;background:#95C6E8"></span><span style="flex:1;font-family:var(--mono);font-size:24px;letter-spacing:0.08em">MIST BLUE</span><span style="font-family:var(--mono);font-size:24px;color:#4A2D7F">#95C6E8</span></div>
+            <div style="display:flex;align-items:center;gap:18px;padding:7px 0"><span style="width:40px;height:40px;border-radius:50%;background:#9A8DC3"></span><span style="flex:1;font-family:var(--mono);font-size:24px;letter-spacing:0.08em">LAVENDER</span><span style="font-family:var(--mono);font-size:24px;color:#4A2D7F">#9A8DC3</span></div>
+            <div style="display:flex;align-items:center;gap:18px;padding:7px 0"><span style="width:40px;height:40px;border-radius:50%;background:#C98EAA"></span><span style="flex:1;font-family:var(--mono);font-size:24px;letter-spacing:0.08em">DUSTY MAUVE</span><span style="font-family:var(--mono);font-size:24px;color:#4A2D7F">#C98EAA</span></div>
+            <div style="display:flex;align-items:center;gap:18px;padding:7px 0"><span style="width:40px;height:40px;border-radius:50%;background:#FDFDFB;box-shadow:inset 0 0 0 1px rgba(42,22,80,0.25)"></span><span style="flex:1;font-family:var(--mono);font-size:24px;letter-spacing:0.08em">CALM WHITE</span><span style="font-family:var(--mono);font-size:24px;color:#4A2D7F">#FDFDFB</span></div>
+            <div style="display:flex;align-items:center;gap:18px;padding:7px 0"><span style="width:40px;height:40px;border-radius:50%;background:#F19F72"></span><span style="flex:1;font-family:var(--mono);font-size:24px;letter-spacing:0.08em">HONEY</span><span style="font-family:var(--mono);font-size:24px;color:#4A2D7F">#F19F72</span></div>
+            <div style="display:flex;align-items:center;gap:18px;padding:7px 0"><span style="width:40px;height:40px;border-radius:50%;background:#E8764B"></span><span style="flex:1;font-family:var(--mono);font-size:24px;letter-spacing:0.08em">TERRACOTTA</span><span style="font-family:var(--mono);font-size:24px;color:#4A2D7F">#E8764B</span></div>
           </div>
           <div style="display:flex;flex-direction:column;gap:10px;border-top:1px dashed rgba(42,22,80,0.4);padding-top:28px">
-            <div style="font-family:var(--mono);font-size:24px;letter-spacing:0.16em;color:#4A2D7F;padding-bottom:8px">SISTEMA TIPOGRÁFICO</div>
-            <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:24px;letter-spacing:0.08em"><span>TÍTULOS</span><span style="color:#4A2D7F">CHLOE REGULAR</span></div>
-            <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:24px;letter-spacing:0.08em"><span>SUBTÍTULOS</span><span style="color:#4A2D7F">OUTFIT MEDIUM</span></div>
-            <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:24px;letter-spacing:0.08em"><span>CUERPO</span><span style="color:#4A2D7F">OUTFIT EXTRALIGHT</span></div>
+            <div style="font-family:var(--mono);font-size:24px;letter-spacing:0.16em;color:#4A2D7F;padding-bottom:8px">TYPOGRAPHIC SYSTEM</div>
+            <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:24px;letter-spacing:0.08em"><span>HEADINGS</span><span style="color:#4A2D7F">CHLOE REGULAR</span></div>
+            <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:24px;letter-spacing:0.08em"><span>SUBHEADINGS</span><span style="color:#4A2D7F">OUTFIT MEDIUM</span></div>
+            <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:24px;letter-spacing:0.08em"><span>BODY</span><span style="color:#4A2D7F">OUTFIT EXTRALIGHT</span></div>
           </div>
         </div>
       </div>
       <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">
-        <span>MARÍA VALLE — EXTRACTO DE CUENTA</span>
-        <span>PÁG. 04/11</span>
+        <span>MARÍA VALLE — ACCOUNT STATEMENT</span>
+        <span>PG. 04/11</span>
       </div>
     </section>
 
-    <!-- ══ 05 · KROMA — APLICACIONES ══ -->
-    <section class="slide" data-label="Kroma · Aplicaciones" style="box-sizing:border-box;background:#FAF8F5;padding:70px 100px 56px;display:flex;flex-direction:column;gap:40px;color:#2A1650">
+    <!-- ══ 05 · KROMA — APPLICATIONS ══ -->
+    <section class="slide" data-label="Kroma · Applications" style="box-sizing:border-box;background:#FAF8F5;padding:70px 100px 56px;display:flex;flex-direction:column;gap:40px;color:#2A1650">
       <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">
-        <span>001 · KROMA — LOGO &amp; APLICACIONES</span>
-        <span>REF. ENTREGA FINAL</span>
+        <span>001 · KROMA — LOGO &amp; APPLICATIONS</span>
+        <span>REF. FINAL DELIVERY</span>
       </div>
       <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:20px 28px;min-height:0">
         <div style="display:flex;flex-direction:column;gap:8px;min-height:0">
           <div class="ph" style="flex:1;min-height:0;position:relative;border-radius:18px;overflow:hidden">
-            <img src="assets/kroma/tarjetas.png" alt="Tarjetas Kroma" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+            <img src="assets/kroma/tarjetas.png" alt="Kroma business cards" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
           </div>
-          <span style="font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">PAPELERÍA</span>
+          <span style="font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">STATIONERY</span>
         </div>
         <div style="display:flex;flex-direction:column;gap:8px;min-height:0">
           <div class="ph" style="flex:1;min-height:0;position:relative;border-radius:18px;overflow:hidden">
-            <img src="assets/kroma/valla.png" alt="Valla Kroma" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+            <img src="assets/kroma/valla.png" alt="Kroma billboard" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
           </div>
-          <span style="font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">SIGNING — FACHADA</span>
+          <span style="font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">SIGNAGE — FAÇADE</span>
         </div>
         <div style="display:flex;flex-direction:column;gap:8px;min-height:0">
           <div class="ph" style="flex:1;min-height:0;position:relative;border-radius:18px;overflow:hidden">
-            <img src="assets/kroma/packaging.png" alt="Packaging Kroma" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+            <img src="assets/kroma/packaging.png" alt="Kroma packaging" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
           </div>
           <span style="font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">PACKAGING</span>
         </div>
         <div style="display:flex;flex-direction:column;gap:8px;min-height:0">
           <div class="ph" style="flex:1;min-height:0;position:relative;border-radius:18px;overflow:hidden">
-            <img src="assets/kroma/web.png" alt="Web Kroma" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+            <img src="assets/kroma/web.png" alt="Kroma website" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
           </div>
           <span style="font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">WEB — KROMALIVING.COM</span>
         </div>
       </div>
       <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">
-        <span>MARÍA VALLE — EXTRACTO DE CUENTA</span>
-        <span>PÁG. 05/11</span>
+        <span>MARÍA VALLE — ACCOUNT STATEMENT</span>
+        <span>PG. 05/11</span>
       </div>
     </section>
 
-    <!-- ══ 06 · ACTIVUM RRSS — APERTURA ══ -->
-    <section class="slide" data-label="RRSS" style="box-sizing:border-box;background:#F0EBF8;padding:80px 100px 56px;display:flex;flex-direction:column;color:#2A1650">
+    <!-- ══ 06 · ACTIVUM SOCIAL — OPENING ══ -->
+    <section class="slide" data-label="Social" style="box-sizing:border-box;background:#F0EBF8;padding:80px 100px 56px;display:flex;flex-direction:column;color:#2A1650">
       <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">
-        <span>TRANSACCIÓN Nº 002</span>
-        <span>CONCEPTO: CONTENIDO SOCIAL</span>
+        <span>TRANSACTION NO. 002</span>
+        <span>DESCRIPTION: SOCIAL CONTENT</span>
       </div>
       <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:36px">
         <h1 style="font-family:'Playfair Display',serif;font-style:italic;font-weight:500;font-size:200px;line-height:1;margin:0">Activum</h1>
-        <div style="font-family:var(--mono);font-size:64px;letter-spacing:0.1em;font-weight:600;color:#4A2D7F">+50 PIEZAS/MES</div>
+        <div style="font-family:var(--mono);font-size:64px;letter-spacing:0.1em;font-weight:600;color:#4A2D7F">+50 ASSETS/MONTH</div>
         <div style="border-top:1px dashed rgba(42,22,80,0.4);padding-top:36px;max-width:1020px">
-          <p style="font-family:'Syne',sans-serif;font-size:32px;line-height:1.5;margin:0">No piezas sueltas: un sistema. Plantillas reutilizables para carruseles, stories y reels que mantienen la coherencia de marca en proyectos distintos.</p>
+          <p style="font-family:'Syne',sans-serif;font-size:32px;line-height:1.5;margin:0">Not one-off pieces: a system. Reusable templates for carousels, stories and reels that keep the brand consistent across different projects.</p>
         </div>
       </div>
       <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">
-        <span>MARÍA VALLE — EXTRACTO DE CUENTA</span>
-        <span>PÁG. 06/11</span>
+        <span>MARÍA VALLE — ACCOUNT STATEMENT</span>
+        <span>PG. 06/11</span>
       </div>
     </section>
 
-    <!-- ══ 07 · RRSS — EL SISTEMA ══ -->
-    <section class="slide" data-label="RRSS · Sistema" style="box-sizing:border-box;background:#FAF8F5;padding:70px 100px 56px;display:flex;flex-direction:column;gap:36px;color:#2A1650">
+    <!-- ══ 07 · SOCIAL — THE SYSTEM ══ -->
+    <section class="slide" data-label="Social · System" style="box-sizing:border-box;background:#FAF8F5;padding:70px 100px 56px;display:flex;flex-direction:column;gap:36px;color:#2A1650">
       <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">
-        <span>002 · ACTIVUM — SISTEMA DE CONTENIDO</span>
-        <span>3 CUENTAS GESTIONADAS</span>
+        <span>002 · ACTIVUM — CONTENT SYSTEM</span>
+        <span>3 ACCOUNTS MANAGED</span>
       </div>
       <div style="flex:1;display:flex;gap:30px;min-height:0">
         <div style="flex:1;display:flex;flex-direction:column;min-height:0;background:#FFFFFF;border:1px solid rgba(42,22,80,0.15);border-radius:24px;overflow:hidden;box-shadow:0 14px 44px rgba(42,22,80,0.08)">
           <a href="https://www.instagram.com/activum_/" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:16px;padding:16px 24px;text-decoration:none;color:#2A1650;border-bottom:1px solid rgba(42,22,80,0.12)">
             <div style="width:56px;height:56px;flex:none;border-radius:50%;background:linear-gradient(135deg,#4A2D7F,#2A1650);display:flex;align-items:center;justify-content:center;color:#FAF8F5;font-family:'Syne',sans-serif;font-weight:700;font-size:24px">A</div>
             <span style="flex:1;font-family:'Syne',sans-serif;font-weight:700;font-size:26px">@activum_</span>
-            <span style="font-family:var(--mono);font-size:24px;letter-spacing:0.1em;color:#4A2D7F">VER ↗</span>
+            <span style="font-family:var(--mono);font-size:24px;letter-spacing:0.1em;color:#4A2D7F">VIEW ↗</span>
           </a>
           <div class="ph" style="flex:1;min-height:0;position:relative">
-            <img src="assets/ig-activum.png" alt="Captura del feed @activum_" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+            <img src="assets/ig-activum.png" alt="Screenshot of the @activum_ feed" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
           </div>
         </div>
         <div style="flex:1;display:flex;flex-direction:column;min-height:0;background:#FFFFFF;border:1px solid rgba(42,22,80,0.15);border-radius:24px;overflow:hidden;box-shadow:0 14px 44px rgba(42,22,80,0.08)">
           <a href="https://www.instagram.com/blink_malaga" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:16px;padding:16px 24px;text-decoration:none;color:#2A1650;border-bottom:1px solid rgba(42,22,80,0.12)">
             <div style="width:56px;height:56px;flex:none;border-radius:50%;background:linear-gradient(135deg,#4A2D7F,#2A1650);display:flex;align-items:center;justify-content:center;color:#FAF8F5;font-family:'Syne',sans-serif;font-weight:700;font-size:24px">B</div>
             <span style="flex:1;font-family:'Syne',sans-serif;font-weight:700;font-size:26px">@blink_malaga</span>
-            <span style="font-family:var(--mono);font-size:24px;letter-spacing:0.1em;color:#4A2D7F">VER ↗</span>
+            <span style="font-family:var(--mono);font-size:24px;letter-spacing:0.1em;color:#4A2D7F">VIEW ↗</span>
           </a>
           <div class="ph" style="flex:1;min-height:0;position:relative">
-            <img src="assets/ig-blink.png" alt="Captura del feed @blink_malaga" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+            <img src="assets/ig-blink.png" alt="Screenshot of the @blink_malaga feed" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
           </div>
         </div>
         <div style="flex:1;display:flex;flex-direction:column;min-height:0;background:#FFFFFF;border:1px solid rgba(42,22,80,0.15);border-radius:24px;overflow:hidden;box-shadow:0 14px 44px rgba(42,22,80,0.08)">
           <a href="https://www.instagram.com/lavidda.es" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:16px;padding:16px 24px;text-decoration:none;color:#2A1650;border-bottom:1px solid rgba(42,22,80,0.12)">
             <div style="width:56px;height:56px;flex:none;border-radius:50%;background:linear-gradient(135deg,#4A2D7F,#2A1650);display:flex;align-items:center;justify-content:center;color:#FAF8F5;font-family:'Syne',sans-serif;font-weight:700;font-size:24px">L</div>
             <span style="flex:1;font-family:'Syne',sans-serif;font-weight:700;font-size:26px">@lavidda.es</span>
-            <span style="font-family:var(--mono);font-size:24px;letter-spacing:0.1em;color:#4A2D7F">VER ↗</span>
+            <span style="font-family:var(--mono);font-size:24px;letter-spacing:0.1em;color:#4A2D7F">VIEW ↗</span>
           </a>
           <div class="ph" style="flex:1;min-height:0;position:relative">
-            <img src="assets/ig-lavidda.png" alt="Captura del feed @lavidda.es" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+            <img src="assets/ig-lavidda.png" alt="Screenshot of the @lavidda.es feed" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
           </div>
         </div>
       </div>
       <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">
-        <span>MARÍA VALLE — EXTRACTO DE CUENTA</span>
-        <span>PÁG. 07/11</span>
+        <span>MARÍA VALLE — ACCOUNT STATEMENT</span>
+        <span>PG. 07/11</span>
       </div>
     </section>
 
-    <!-- ══ 08 · ONSEN — APERTURA ══ -->
+    <!-- ══ 08 · ONSEN — OPENING ══ -->
     <section class="slide" data-label="Onsen" style="box-sizing:border-box;background:#F5E6E8;padding:80px 100px 56px;display:flex;flex-direction:column;color:#2A1650">
       <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">
-        <span>TRANSACCIÓN Nº 003</span>
-        <span>CONCEPTO: COMUNICACIÓN INTERNA</span>
+        <span>TRANSACTION NO. 003</span>
+        <span>DESCRIPTION: INTERNAL COMMUNICATION</span>
       </div>
       <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:36px">
         <h1 style="font-family:'Playfair Display',serif;font-style:italic;font-weight:500;font-size:200px;line-height:1;margin:0">Activum Inside</h1>
-        <div style="font-family:var(--mono);font-size:64px;letter-spacing:0.1em;font-weight:600;color:#4A2D7F">+1 NEWSLETTER INTERNA</div>
+        <div style="font-family:var(--mono);font-size:64px;letter-spacing:0.1em;font-weight:600;color:#4A2D7F">+1 INTERNAL NEWSLETTER</div>
         <div style="border-top:1px dashed rgba(42,22,80,0.4);padding-top:36px;max-width:980px">
-          <p style="font-family:'Syne',sans-serif;font-size:32px;line-height:1.5;margin:0">Revista interna digital para el equipo de Activum: diseño editorial, contenido y desarrollo web de principio a fin.</p>
+          <p style="font-family:'Syne',sans-serif;font-size:32px;line-height:1.5;margin:0">Digital internal magazine for the Activum team: editorial design, content and web development from start to finish.</p>
         </div>
       </div>
       <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">
-        <span>MARÍA VALLE — EXTRACTO DE CUENTA</span>
-        <span>PÁG. 08/11</span>
+        <span>MARÍA VALLE — ACCOUNT STATEMENT</span>
+        <span>PG. 08/11</span>
       </div>
     </section>
 
-    <!-- ══ 09 · ONSEN — PIEZAS ══ -->
-    <section class="slide" data-label="Onsen · Piezas" style="box-sizing:border-box;background:#FAF8F5;padding:70px 100px 56px;display:flex;flex-direction:column;gap:28px;color:#2A1650">
+    <!-- ══ 09 · ONSEN — PIECES ══ -->
+    <section class="slide" data-label="Onsen · Pieces" style="box-sizing:border-box;background:#FAF8F5;padding:70px 100px 56px;display:flex;flex-direction:column;gap:28px;color:#2A1650">
       <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">
-        <span>003 · ACTIVUM INSIDE — REVISTA INTERNA</span>
+        <span>003 · ACTIVUM INSIDE — INTERNAL MAGAZINE</span>
         <span>REF. NEWSLETTER</span>
       </div>
       <div style="flex:1;display:flex;gap:36px;min-height:0">
@@ -375,39 +375,39 @@
               <span style="flex:1;background:#FFFFFF;border-radius:999px;padding:8px 22px;font-family:var(--mono);font-size:24px;letter-spacing:0.06em;color:#2A1650">activum-inside.vercel.app&nbsp;&nbsp;↗</span>
             </a>
             <div class="ph" style="aspect-ratio:1200/526;position:relative">
-              <img src="assets/activum-inside-web.webp" alt="Captura de Activum Inside" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+              <img src="assets/activum-inside-web.webp" alt="Screenshot of Activum Inside" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
             </div>
           </div>
-          <span style="font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">WEB — <a href="https://activum-inside.vercel.app/" target="_blank" rel="noopener" style="color:#4A2D7F">ACTIVUM-INSIDE.VERCEL.APP · VER EN VIVO ↗</a></span>
+          <span style="font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">WEB — <a href="https://activum-inside.vercel.app/" target="_blank" rel="noopener" style="color:#4A2D7F">ACTIVUM-INSIDE.VERCEL.APP · VIEW LIVE ↗</a></span>
         </div>
         <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:20px;padding-left:36px;border-left:1px dashed rgba(42,22,80,0.4)">
-          <div style="font-family:'Playfair Display',serif;font-style:italic;font-size:56px;line-height:1.15;font-weight:500">una revista para el equipo</div>
-          <p style="font-family:'Syne',sans-serif;font-size:28px;line-height:1.5;margin:0;color:#4A2D7F;max-width:640px">Newsletter interna digital de Activum: concepto editorial, diseño y desarrollo web, pensada para leerse como una revista.</p>
+          <div style="font-family:'Playfair Display',serif;font-style:italic;font-size:56px;line-height:1.15;font-weight:500">a magazine for the team</div>
+          <p style="font-family:'Syne',sans-serif;font-size:28px;line-height:1.5;margin:0;color:#4A2D7F;max-width:640px">Activum's internal digital newsletter: editorial concept, design and web development, built to read like a magazine.</p>
         </div>
       </div>
       <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">
-        <span>MARÍA VALLE — EXTRACTO DE CUENTA</span>
-        <span>PÁG. 09/11</span>
+        <span>MARÍA VALLE — ACCOUNT STATEMENT</span>
+        <span>PG. 09/11</span>
       </div>
     </section>
 
     <!-- ══ 10 · FREELANCE ══ -->
     <section class="slide" data-label="Freelance" style="box-sizing:border-box;background:#F0EBF8;padding:70px 100px 56px;display:flex;flex-direction:column;gap:36px;color:#2A1650">
       <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">
-        <span>TRANSACCIÓN Nº 004</span>
-        <span>CONCEPTO: PROYECTO PROPIO</span>
+        <span>TRANSACTION NO. 004</span>
+        <span>DESCRIPTION: PERSONAL PROJECT</span>
       </div>
       <div style="display:flex;align-items:baseline;gap:48px">
         <h1 style="font-family:'Playfair Display',serif;font-style:italic;font-weight:500;font-size:130px;line-height:1;margin:0">Freelance</h1>
-        <div style="font-family:var(--mono);font-size:44px;letter-spacing:0.1em;font-weight:600;color:#4A2D7F">+1 PROYECTO PROPIO</div>
+        <div style="font-family:var(--mono);font-size:44px;letter-spacing:0.1em;font-weight:600;color:#4A2D7F">+1 PERSONAL PROJECT</div>
       </div>
-      <p style="font-family:'Syne',sans-serif;font-size:30px;line-height:1.5;margin:0;max-width:1100px">Melendo — identidad y web para un desarrollador full-stack. Proyecto por cuenta propia, fuera del sector inmobiliario.</p>
+      <p style="font-family:'Syne',sans-serif;font-size:30px;line-height:1.5;margin:0;max-width:1100px">Melendo — identity and website for a full-stack developer. Self-initiated project, outside the real-estate sector.</p>
       <div style="flex:1;display:flex;gap:32px;min-height:0">
         <div style="flex:1;display:flex;flex-direction:column;gap:12px;min-height:0">
           <div style="flex:1;min-height:0;background:#FFF9F2;border:1px solid rgba(73,50,34,0.2);border-radius:18px;padding:36px 44px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between">
             <div style="display:flex;align-items:center;gap:40px">
-              <img src="assets/uploads/logo-completo-melendo.png" alt="Logo Melendo" style="height:180px;width:auto;object-fit:contain">
-              <img src="assets/uploads/logo-corto-melendo.png" alt="Logotipo horizontal Melendo" style="height:44px;width:auto;object-fit:contain">
+              <img src="assets/uploads/logo-completo-melendo.png" alt="Melendo logo" style="height:180px;width:auto;object-fit:contain">
+              <img src="assets/uploads/logo-corto-melendo.png" alt="Melendo horizontal logo" style="height:44px;width:auto;object-fit:contain">
             </div>
             <div style="display:flex;gap:32px">
               <div style="display:flex;flex-direction:column;align-items:center;gap:10px"><span style="width:52px;height:52px;border-radius:50%;background:#496977"></span><span style="font-family:var(--mono);font-size:24px;color:#493222">#496977</span></div>
@@ -417,7 +417,7 @@
               <div style="display:flex;flex-direction:column;align-items:center;gap:10px"><span style="width:52px;height:52px;border-radius:50%;background:#493222"></span><span style="font-family:var(--mono);font-size:24px;color:#493222">#493222</span></div>
             </div>
           </div>
-          <span style="font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">IDENTIDAD — LOGO &amp; PALETA</span>
+          <span style="font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">IDENTITY — LOGO &amp; PALETTE</span>
         </div>
         <div style="flex:1;display:flex;flex-direction:column;gap:12px;min-height:0">
           <div style="flex:1;min-height:0;display:flex;flex-direction:column;background:#FFFFFF;border:1px solid rgba(42,22,80,0.15);border-radius:18px;overflow:hidden">
@@ -430,44 +430,44 @@
               <span style="flex:1;background:#FFFFFF;border-radius:999px;padding:8px 22px;font-family:var(--mono);font-size:24px;letter-spacing:0.06em;color:#493222">melendo.vercel.app&nbsp;&nbsp;↗</span>
             </a>
             <div class="ph" style="flex:1;min-height:0;position:relative">
-              <img src="assets/melendo-web.webp" alt="Captura de la web Melendo" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+              <img src="assets/melendo-web.webp" alt="Screenshot of the Melendo website" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
             </div>
           </div>
-          <span style="font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">WEB — <a href="https://melendo.vercel.app/" target="_blank" rel="noopener" style="color:#4A2D7F">MELENDO.VERCEL.APP · VER EN VIVO ↗</a></span>
+          <span style="font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">WEB — <a href="https://melendo.vercel.app/" target="_blank" rel="noopener" style="color:#4A2D7F">MELENDO.VERCEL.APP · VIEW LIVE ↗</a></span>
         </div>
       </div>
       <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">
-        <span>MARÍA VALLE — EXTRACTO DE CUENTA</span>
-        <span>PÁG. 10/11</span>
+        <span>MARÍA VALLE — ACCOUNT STATEMENT</span>
+        <span>PG. 10/11</span>
       </div>
     </section>
 
-    <!-- ══ 11 · SALDO DISPONIBLE ══ -->
-    <section class="slide" data-label="Saldo" style="box-sizing:border-box;background:#FAF8F5;padding:80px 100px 56px;display:flex;flex-direction:column;align-items:center;color:#2A1650">
+    <!-- ══ 11 · AVAILABLE BALANCE ══ -->
+    <section class="slide" data-label="Balance" style="box-sizing:border-box;background:#FAF8F5;padding:80px 100px 56px;display:flex;flex-direction:column;align-items:center;color:#2A1650">
       <div style="width:900px;flex:1;display:flex;flex-direction:column;justify-content:center;gap:0">
-        <div style="text-align:center;font-family:var(--mono);font-size:24px;letter-spacing:0.2em;color:#4A2D7F;padding-bottom:28px;border-bottom:1px dashed rgba(42,22,80,0.4)">RESUMEN DE CUENTA</div>
-        <h1 style="font-family:'Playfair Display',serif;font-style:italic;font-weight:500;font-size:96px;line-height:1.1;margin:44px 0;text-align:center">Saldo disponible</h1>
+        <div style="text-align:center;font-family:var(--mono);font-size:24px;letter-spacing:0.2em;color:#4A2D7F;padding-bottom:28px;border-bottom:1px dashed rgba(42,22,80,0.4)">ACCOUNT SUMMARY</div>
+        <h1 style="font-family:'Playfair Display',serif;font-style:italic;font-weight:500;font-size:96px;line-height:1.1;margin:44px 0;text-align:center">Available balance</h1>
         <div style="display:flex;justify-content:space-between;padding:22px 0;border-top:1px dashed rgba(42,22,80,0.4);font-family:var(--mono);font-size:30px;letter-spacing:0.1em">
-          <span>NARRATIVA</span>
+          <span>STORYTELLING</span>
           <span style="font-weight:600">+ ✓</span>
         </div>
         <div style="display:flex;justify-content:space-between;padding:22px 0;border-top:1px dashed rgba(42,22,80,0.4);font-family:var(--mono);font-size:30px;letter-spacing:0.1em">
-          <span>DIRECTA</span>
+          <span>DIRECT</span>
           <span style="font-weight:600">+ ✓</span>
         </div>
         <div style="display:flex;justify-content:space-between;padding:22px 0;border-top:1px dashed rgba(42,22,80,0.4);border-bottom:1px dashed rgba(42,22,80,0.4);font-family:var(--mono);font-size:30px;letter-spacing:0.1em">
-          <span>VERSÁTIL</span>
+          <span>VERSATILE</span>
           <span style="font-weight:600">+ ✓</span>
         </div>
         <div style="display:flex;flex-direction:column;gap:14px;padding:44px 0 0;align-items:center">
           <div style="font-family:var(--mono);font-size:26px;letter-spacing:0.12em;color:#4A2D7F">MARIA.VSANCHEZ00@GMAIL.COM</div>
           <div style="font-family:var(--mono);font-size:26px;letter-spacing:0.12em;color:#4A2D7F">LINKEDIN.COM/IN/MARIAVALLE · BEHANCE.NET/MARIAVALLE</div>
-          <div style="font-family:var(--mono);font-size:24px;letter-spacing:0.24em;color:#2A1650;padding-top:28px">*** GRACIAS POR SU VISITA ***</div>
+          <div style="font-family:var(--mono);font-size:24px;letter-spacing:0.24em;color:#2A1650;padding-top:28px">*** THANK YOU FOR YOUR VISIT ***</div>
         </div>
       </div>
       <div style="width:100%;display:flex;justify-content:space-between;font-family:var(--mono);font-size:24px;letter-spacing:0.14em;color:#4A2D7F">
-        <span>MARÍA VALLE — EXTRACTO DE CUENTA</span>
-        <span>PÁG. 11/11</span>
+        <span>MARÍA VALLE — ACCOUNT STATEMENT</span>
+        <span>PG. 11/11</span>
       </div>
     </section>
 
@@ -476,13 +476,13 @@
 
 <!-- ── nav chrome ── -->
 <div class="ui pager">
-  <button id="prevBtn" aria-label="Anterior">‹</button>
+  <button id="prevBtn" aria-label="Previous">‹</button>
   <span id="counter">1 / 11</span>
-  <button id="nextBtn" aria-label="Siguiente">›</button>
+  <button id="nextBtn" aria-label="Next">›</button>
 </div>
 <div class="ui brandmark">MARÍA VALLE — PORTFOLIO</div>
-<div class="ui hint">← → para navegar · P para imprimir/PDF · F pantalla completa</div>
-<button id="fsBtn" class="ui fsBtn" aria-label="Pantalla completa">⛶</button>
+<div class="ui hint">← → to navigate · P to print/PDF · F fullscreen</div>
+<button id="fsBtn" class="ui fsBtn" aria-label="Fullscreen">⛶</button>
 
 <script>
 (() => {
@@ -604,9 +604,9 @@
     setTimeout(() => { if (!done) { done = true; finish(); } }, 700);
   }
 
-  // Special transition, Portada → Extracto: the card swipes left through the
-  // datáfono, and that same leftward motion carries straight into the page
-  // slide that brings the statement in — one continuous gesture.
+  // Special transition, Cover → Statement: the card swipes left through the
+  // card reader, and that same leftward motion carries straight into the
+  // page slide that brings the statement in — one continuous gesture.
   function cardSwipeForward() {
     animating = true;
     const portada = slides[0], extracto = slides[1];

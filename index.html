@@ -54,6 +54,30 @@
   .ph{background:#EFEBE4;display:block}
   .ph img{display:block}
 
+  /* ── access gate ── */
+  #gate{position:fixed;inset:0;z-index:100;background:#2A1650;display:flex;align-items:center;justify-content:center;
+    font-family:var(--mono);transition:opacity .4s ease, visibility .4s ease}
+  #gate.unlocked{opacity:0;visibility:hidden;pointer-events:none}
+  #gate.shake #gateForm{animation:gate-shake .4s}
+  @keyframes gate-shake{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+  #gateForm{display:flex;flex-direction:column;align-items:center;gap:16px;width:min(88vw,420px)}
+  .gate-mark{font-family:'Playfair Display',serif;font-style:italic;font-size:34px;color:#F5E6E8;margin-bottom:6px}
+  #gateForm label{font-size:11px;letter-spacing:.22em;color:#B8B4DC}
+  #gatePass{width:100%;box-sizing:border-box;background:transparent;border:1px solid rgba(250,248,245,.35);
+    border-radius:999px;padding:14px 20px;color:#FAF8F5;font-family:var(--mono);font-size:16px;letter-spacing:.14em;
+    text-align:center;outline:none}
+  #gatePass:focus{border-color:var(--chip)}
+  #gateForm button{width:100%;background:var(--chip);color:#2A1650;border:0;border-radius:999px;padding:14px 20px;
+    font-family:var(--mono);font-weight:600;font-size:13px;letter-spacing:.14em;cursor:pointer}
+  #gateForm button:hover{opacity:.9}
+  #gateError{font-size:12px;letter-spacing:.08em;color:#F0A98E;opacity:0;height:14px;transition:opacity .2s}
+  #gateError.show{opacity:1}
+
+  /* ── fullscreen toggle ── */
+  .fsBtn{top:28px;right:28px;background:rgba(42,22,80,.72);backdrop-filter:blur(8px);border:0;border-radius:999px;
+    color:#FAF8F5;width:38px;height:38px;font-size:16px;cursor:pointer}
+  .fsBtn:hover{opacity:.9}
+
   /* ── print: one slide per page ── */
   @media print{
     html,body{background:#fff;overflow:visible;height:auto}
@@ -64,11 +88,22 @@
     #tarjetaCard{transform:none!important}
     #tarjetaCard::before{opacity:0!important}
     .ui{display:none!important}
+    #gate{display:none!important}
     @page{size:20in 11.25in;margin:0}
   }
 </style>
 </head>
 <body>
+
+<div id="gate">
+  <form id="gateForm" autocomplete="off">
+    <div class="gate-mark">mv&nbsp;™</div>
+    <label for="gatePass">CONTRASEÑA DE ACCESO</label>
+    <input id="gatePass" type="password" autocomplete="off" spellcheck="false" autocapitalize="off">
+    <button type="submit">ENTRAR ↗</button>
+    <div id="gateError">Contraseña incorrecta</div>
+  </form>
+</div>
 
 <div id="stage">
   <div id="canvas">
@@ -446,7 +481,8 @@
   <button id="nextBtn" aria-label="Siguiente">›</button>
 </div>
 <div class="ui brandmark">MARÍA VALLE — PORTFOLIO</div>
-<div class="ui hint">← → para navegar · P para imprimir/PDF</div>
+<div class="ui hint">← → para navegar · P para imprimir/PDF · F pantalla completa</div>
+<button id="fsBtn" class="ui fsBtn" aria-label="Pantalla completa">⛶</button>
 
 <script>
 (() => {
@@ -461,12 +497,50 @@
   let idx = 0;
   let animating = false;
 
+  // Cover-fill (not contain): the canvas always fills the viewport edge to
+  // edge, no letterboxing bars — the trade-off is that on a non-16:9 screen
+  // the slide's far edges get cropped instead of shown in full.
   function layout() {
-    const s = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+    const s = Math.max(window.innerWidth / 1920, window.innerHeight / 1080);
     canvas.style.transform = 'translate(-50%,-50%) scale(' + s + ')';
   }
   window.addEventListener('resize', layout);
   layout();
+
+  // ── access gate ──
+  const gate = document.getElementById('gate');
+  const gateForm = document.getElementById('gateForm');
+  const gatePass = document.getElementById('gatePass');
+  const gateError = document.getElementById('gateError');
+  const PASSWORD = 'Revolut';
+
+  if (sessionStorage.getItem('mv-unlocked') === '1') {
+    gate.classList.add('unlocked');
+  } else {
+    gatePass.focus();
+  }
+  gateForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (gatePass.value === PASSWORD) {
+      sessionStorage.setItem('mv-unlocked', '1');
+      gate.classList.add('unlocked');
+    } else {
+      gateError.classList.add('show');
+      gate.classList.remove('shake');
+      void gate.offsetWidth;
+      gate.classList.add('shake');
+      gatePass.value = '';
+      gatePass.focus();
+    }
+  });
+
+  // ── fullscreen toggle (needs a user gesture — browsers block auto-fullscreen) ──
+  const fsBtn = document.getElementById('fsBtn');
+  function toggleFullscreen() {
+    if (!document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
+    else document.exitFullscreen();
+  }
+  fsBtn.addEventListener('click', (e) => { e.stopPropagation(); toggleFullscreen(); });
 
   function updateChrome() {
     counter.textContent = (idx + 1) + ' / ' + total;
@@ -578,11 +652,13 @@
   }
 
   window.addEventListener('keydown', (e) => {
+    if (!gate.classList.contains('unlocked')) return; // locked: let the password field have all keys
     if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { next(); e.preventDefault(); }
     else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { prev(); e.preventDefault(); }
     else if (e.key === 'Home') jump(0);
     else if (e.key === 'End') jump(total - 1);
     else if (e.key === 'p' || e.key === 'P') { window.print(); }
+    else if (e.key === 'f' || e.key === 'F') { toggleFullscreen(); }
     else if (/^[1-9]$/.test(e.key)) jump(parseInt(e.key, 10) - 1);
     else return;
     bump();
